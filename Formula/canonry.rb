@@ -1,8 +1,8 @@
 class Canonry < Formula
   desc "Agent-first AEO operating platform"
   homepage "https://canonry.ai/platform"
-  url "https://registry.npmjs.org/@canonry/canonry/-/canonry-7.203.0.tgz"
-  sha256 "b07631eb457f38c7fb5967d360034fb125f0d2264e4266eb7dd0f6919b79fd32"
+  url "https://registry.npmjs.org/@canonry/canonry/-/canonry-7.203.1.tgz"
+  sha256 "87cd02c468db5f5a526554f04e78d78c9a0628f0243324257313eebde8c7c485"
   license "FSL-1.1-ALv2"
 
   depends_on "node"
